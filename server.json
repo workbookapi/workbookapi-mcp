@@ -4,17 +4,61 @@
   "title": "WorkbookAPI",
   "description": "Check Excel workbooks locally; calculate them through the WorkbookAPI hosted API.",
   "websiteUrl": "https://workbookapi.com",
-  "version": "0.2.0",
+  "repository": {
+    "url": "https://github.com/workbookapi/workbookapi-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://workbookapi.com/design/brand/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    },
+    {
+      "src": "https://workbookapi.com/design/brand/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "version": "0.2.1",
   "packages": [
     {
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "workbookapi-mcp",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "runtimeHint": "npx",
       "transport": {
         "type": "stdio"
-      }
+      },
+      "environmentVariables": [
+        {
+          "name": "WORKBOOKAPI_API_KEY",
+          "description": "WorkbookAPI API key for the hosted tools (upload_model, get_model, set_interface, calculate, run_scenarios); check_workbook and describe_workbook work without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.workbookapi.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "isRequired": true,
+          "isSecret": true,
+          "value": "Bearer {api_key}",
+          "variables": {
+            "api_key": {
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
     }
   ]
 }
