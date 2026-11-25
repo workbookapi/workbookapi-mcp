@@ -1,5 +1,7 @@
 # workbookapi-mcp
 
+[![WorkbookAPI MCP connector](https://glama.ai/mcp/connectors/com.workbookapi/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.workbookapi/mcp)
+
 > This repository holds the documentation, licence and registry manifest of the npm package
 > [`workbookapi-mcp`](https://www.npmjs.com/package/workbookapi-mcp). The package is distributed on npm;
 > its source is not published here. Questions and bug reports: open an issue here or write to
