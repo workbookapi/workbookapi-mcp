@@ -16,6 +16,19 @@ Create an API key in the dashboard. A calc key (`wbk_calc_…`) is enough when t
 assistant only calculates; `upload_model`, `get_model` and `set_interface` need
 an admin key (`wbk_admin_…`). See the [API reference](https://workbookapi.com/docs/).
 
+## Use it in ChatGPT or Claude, nothing to install
+
+WorkbookAPI also runs as a remote MCP server for the models in your account: it lists them, reads their inputs
+and outputs, and calculates them.
+
+- **ChatGPT:** [open WorkbookAPI in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b04b9b9873481919f46c5af7cfdaf79)
+  and press Install plugin, or open Plugins and search for WorkbookAPI.
+- **Claude:** add `https://mcp.workbookapi.com/mcp` as a custom connector.
+
+Both sign in to your WorkbookAPI account; no key is needed. Claude Code, Cursor, VS Code and Codex CLI can use the
+remote server with an API key: see [Connect an AI assistant](https://workbookapi.com/docs/mcp). Install this package
+when you also want to check workbook files on your computer.
+
 ## Install and connect
 
 Requires Node.js 20 or newer. The package has no runtime dependencies.
