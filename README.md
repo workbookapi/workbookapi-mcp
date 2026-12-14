@@ -11,7 +11,7 @@ WorkbookAPI MCP lets an AI assistant check Excel workbooks locally and calculate
 through the WorkbookAPI hosted API. `check_workbook` and `describe_workbook` are
 free local tools that need no account. Five hosted tools use your API key.
 
-Start a [14-day free trial: 1 model, 1,000 scenarios, no card](https://app.workbookapi.com/signup).
+Start a [14-day free trial: 2 models, 1,000 scenarios, no card](https://app.workbookapi.com/signup).
 Create an API key in the dashboard. A calc key (`wbk_calc_…`) is enough when the
 assistant only calculates; `upload_model`, `get_model` and `set_interface` need
 an admin key (`wbk_admin_…`). See the [API reference](https://workbookapi.com/docs/).
@@ -23,7 +23,8 @@ and outputs, and calculates them.
 
 - **ChatGPT:** [open WorkbookAPI in the plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6b04b9b9873481919f46c5af7cfdaf79)
   and press Install plugin, or open Plugins and search for WorkbookAPI.
-- **Claude:** add `https://mcp.workbookapi.com/mcp` as a custom connector.
+- **Claude:** [open WorkbookAPI in the connectors directory](https://claude.ai/directory/connectors/workbookapi)
+  and connect, or add `https://mcp.workbookapi.com/mcp` as a custom connector.
 
 Both sign in to your WorkbookAPI account; no key is needed. Claude Code, Cursor, VS Code and Codex CLI can use the
 remote server with an API key: see [Connect an AI assistant](https://workbookapi.com/docs/mcp). Install this package
